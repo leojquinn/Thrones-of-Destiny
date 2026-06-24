@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thrones of Destiny</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas"></canvas>
+    <div id="ui">
+      <div id="info-panel">
+        <div id="selection-info">Click a unit to select it</div>
+        <div id="resource-bar">
+          <span class="resource"><span class="res-icon food">🍖</span> <span id="food">200</span></span>
+          <span class="resource"><span class="res-icon wood">🪵</span> <span id="wood">200</span></span>
+          <span class="resource"><span class="res-icon gold">🪙</span> <span id="gold">100</span></span>
+          <span class="resource"><span class="res-icon stone">🪨</span> <span id="stone">200</span></span>
+        </div>
+      </div>
+      <div id="minimap-container">
+        <canvas id="minimap-canvas"></canvas>
+      </div>
+    </div>
+  </div>
+  <script src="js/config.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/camera.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/entity.js"></script>
+  <script src="js/unit.js"></script>
+  <script src="js/building.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
