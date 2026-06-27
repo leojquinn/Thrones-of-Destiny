@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bgksc4papx4ag"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_q5ven"]
+
+[sub_resource type="Curve3D" id="Curve3D_20vo2"]
+closed = true
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0.00934732, -0.03181398, -0.014641225, 0, 0, 0, 0, 0, 0, -1.9854873, -0.030595422, -0.023456216, 0, 0, 0, 0, 0, 0, -1.9844708, -0.031600356, -2.0006006, 0, 0, 0, 0, 0, 0, -0.09159124, -0.032736182, -1.9522128),
+"tilts": PackedFloat32Array(0, 0, 0, 0)
+}
+point_count = 4
+
+[node name="Node3D" type="Node3D" unique_id=1694902400]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1049572990]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0003061, 0.03171265, 1.0026742)
+shape = SubResource("SphereShape3D_q5ven")
+debug_color = Color(0, 0.73333335, 1, 1)
+
+[node name="Path3D" type="Path3D" parent="CollisionShape3D" unique_id=1921096476]
+curve = SubResource("Curve3D_20vo2")

@@ -1,17 +1,20 @@
 [gd_scene load_steps=3 format=3 uid="uid://bwvhxqp2v2mwl"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1x5xm"]
-albedo_color = Color(0.36, 0.58, 0.27, 1)
-roughness = 0.8
+albedo_color = Color(0.4, 0.7, 0.3, 1)
+metallic = 0.0
+roughness = 1.0
+texture_filter = 5
+disable_fog = true
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_1x5xm"]
-size = Vector2(200, 200)
+size = Vector2(500, 500)
 subdivide_width = 64
 subdivide_depth = 64
 material = SubResource("StandardMaterial3D_1x5xm")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_l8fwm"]
-size = Vector3(200, 1, 200)
+size = Vector3(500, 1, 500)
 
 [node name="PlainTerrain" type="MeshInstance3D"]
 mesh = SubResource("PlaneMesh_1x5xm")

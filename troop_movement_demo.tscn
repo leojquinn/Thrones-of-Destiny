@@ -1,0 +1,33 @@
+[gd_scene load_steps=3 format=3 uid="uid://troop_movement_demo"]
+
+[ext_resource type="PackedScene" uid="uid://bky4ypk8tj3sn" path="res://scenes/Hexa-Tile-.tscn" id="1"]
+[ext_resource type="Script" path="res://troop_controller.gd" id="2"]
+[ext_resource type="Script" path="res://troop_demo.gd" id="4"]
+
+[node name="TroopMovementDemo" type="Node2D"]
+script = ExtResource("4")
+
+[node name="Hexa-Tile-" parent="." instance=ExtResource("1")]
+
+[node name="TroopController" type="Node2D" parent="."]
+script = ExtResource("2")
+
+[node name="Instructions" type="Label" parent="."]
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 410.0
+offset_bottom = 130.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 0.8)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 14
+text = "Troop Movement Demo
+
+Select the spawner on the white tile, then press Space or click it again to spawn a troop
+Troops appear on the spawner and walk to the nearest hex with room (max 3 per hex)
+Left click a troop circle to select it
+Left click a hex to move the selected troop
+Right click pans the camera
+Scroll wheel zooms the camera"
+autowrap_mode = 3
